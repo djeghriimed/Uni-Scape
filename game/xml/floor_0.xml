@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<floor xmlns="http://www.univ-grenoble-alpes.fr/l3miage/game"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.univ-grenoble-alpes.fr/l3miage/game ../xsd/floor.xsd"
+       name="Floor 0"
+>
+
+    <ground>
+        <area asset="floor_corridor" x="0" y="0" columns="32" rows="18"/>
+        <area asset="floor_classroom" x="40" y="0" columns="9" rows="11"/>
+        <area asset="floor_classroom" x="840" y="0" columns="10" rows="11"/>
+    </ground>
+
+
+    <effects>
+
+        <!-- lumieres -->
+        <effect asset="fx_lamp_pool" x="520" y="176"/>
+        <effect asset="fx_lamp_pool" x="120" y="502"/>
+        <effect asset="fx_lamp_pool" x="510" y="510"/>
+        <effect asset="fx_lamp_pool" x="917" y="502"/>
+        <effect asset="fx_moonlight" x="317" y="103"/>
+        <effect asset="fx_moonlight" x="1157" y="102"/>
+        <effect asset="fx_moonlight" x="877" y="102"/>
+        <effect asset="fx_moonlight" x="477" y="103"/>
+        <effect asset="fx_moonlight" x="716" y="102"/>
+        <effect asset="fx_moonlight" x="77" y="102"/>
+        <effect asset="fx_moonlight" x="617" y="102"/>
+        <effect asset="fx_moonlight" x="565" y="100"/>
+        <effect asset="fx_moonlight" x="574" y="248"/>
+
+    </effects>
+
+
+    <walls>
+
+        <area asset="wall_top" x="0" y="0" columns="14" rows="1"/>
+        <area asset="wall_top" x="680" y="0" columns="15" rows="1"/>
+        <area asset="wall_top" x="0" y="680" columns="32" rows="1"/>
+
+        <area asset="wall_top" x="0" y="360" columns="5" rows="1"/>
+        <area asset="wall_top" x="240" y="360" columns="5" rows="1"/>
+        <area asset="wall_top" x="800" y="360" columns="5" rows="1"/>
+        <area asset="wall_top" x="1040" y="360" columns="6" rows="1"/>
+
+        <area asset="wall_top" x="0" y="40" columns="1" rows="8"/>
+        <area asset="wall_top" x="400" y="40" columns="1" rows="8"/>
+        <area asset="wall_top" x="800" y="40" columns="1" rows="8"/>
+        <area asset="wall_top" x="1240" y="40" columns="1" rows="8"/>
+        <area asset="wall_top" x="0" y="400" columns="1" rows="7"/>
+        <area asset="wall_top" x="1240" y="400" columns="1" rows="7"/>
+
+        <wall asset="wall_corner_inner_left" x="40" y="40"/>
+        <wall asset="wall_window" x="80" y="40"/>
+        <area asset="wall_front" x="120" y="40" columns="5" rows="1"/>
+        <wall asset="wall_window" x="320" y="40"/>
+        <wall asset="wall_corner_inner_right" x="360" y="40"/>
+
+        <wall asset="wall_corner_inner_left" x="440" y="40"/>
+        <wall asset="wall_window" x="480" y="40"/>
+        <wall asset="wall_front" x="520" y="40"/>
+        <wall asset="wall_front" x="680" y="40"/>
+        <wall asset="wall_window" x="720" y="40"/>
+        <wall asset="wall_corner_inner_right" x="760" y="40"/>
+
+        <wall asset="wall_corner_inner_left" x="840" y="40"/>
+        <wall asset="wall_window" x="880" y="40"/>
+        <area asset="wall_front" x="920" y="40" columns="6" rows="1"/>
+        <wall asset="wall_window" x="1160" y="40"/>
+        <wall asset="wall_corner_inner_right" x="1200" y="40"/>
+
+        <wall asset="wall_corner_inner_left" x="40" y="400"/>
+        <area asset="wall_front" x="80" y="400" columns="2" rows="1"/>
+        <wall asset="wall_corner_outer_right" x="160" y="400"/>
+        <wall asset="wall_doorway" x="200" y="400"/>
+        <wall asset="wall_corner_outer_left" x="240" y="400"/>
+        <area asset="wall_front" x="280" y="400" columns="3" rows="1"/>
+        <wall asset="wall_corner_outer_right" x="400" y="400"/>
+
+        <wall asset="wall_corner_outer_left" x="800" y="400"/>
+        <area asset="wall_front" x="840" y="400" columns="3" rows="1"/>
+        <wall asset="wall_corner_outer_right" x="960" y="400"/>
+        <wall asset="wall_doorway" x="1000" y="400"/>
+        <wall asset="wall_corner_outer_left" x="1040" y="400"/>
+        <area asset="wall_front" x="1080" y="400" columns="3" rows="1"/>
+        <wall asset="wall_corner_inner_right" x="1200" y="400"/>
+
+    </walls>
+
+
+    <wallObjects>
+
+        <wallObject asset="board" x="140" y="50"/>
+        <wallObject asset="board" x="960" y="50"/>
+
+        <wallObject asset="camera" x="522" y="50"/>
+
+    </wallObjects>
+
+
+    <rooms>
+
+        <room name="Classroom A">
+            <furniture asset="teacher_desk" x="160" y="108"/>
+            <furniture asset="desk" x="80" y="196"/>
+            <furniture asset="desk" x="80" y="280"/>
+            <furniture asset="desk" x="240" y="196"/>
+            <furniture asset="desk" x="240" y="280"/>
+        </room>
+
+        <room name="Entrance hall">
+            <furniture asset="exit" x="560" y="0"/>
+            <furniture asset="plant" x="448" y="104"/>
+            <furniture asset="plant" x="764" y="104"/>
+            <furniture asset="teacher_desk" x="470" y="250"/>
+            <furniture asset="bench" x="704" y="290"/>
+        </room>
+
+        <room name="Classroom B">
+            <furniture asset="teacher_desk" x="980" y="108"/>
+            <furniture asset="desk" x="866" y="196"/>
+            <furniture asset="desk" x="866" y="280"/>
+            <furniture asset="desk" x="1000" y="196"/>
+            <furniture asset="desk" x="1000" y="280"/>
+            <furniture asset="desk" x="1134" y="196"/>
+            <furniture asset="desk" x="1134" y="280"/>
+        </room>
+
+    </rooms>
+
+
+    <corridor>
+
+        <furniture asset="lockers" x="40" y="400"/>
+        <furniture asset="lockers" x="80" y="400"/>
+        <furniture asset="lockers" x="120" y="400"/>
+        <furniture asset="lockers" x="280" y="400"/>
+        <furniture asset="lockers" x="320" y="400"/>
+        <furniture asset="lockers" x="360" y="400"/>
+
+        <furniture asset="lockers" x="840" y="400"/>
+        <furniture asset="lockers" x="880" y="400"/>
+        <furniture asset="lockers" x="920" y="400"/>
+        <furniture asset="vending_machine" x="1086" y="400"/>
+        <furniture asset="bin" x="1140" y="444"/>
+
+        <furniture asset="stairs" x="1100" y="532"/>
+
+    </corridor>
+
+
+    <items>
+        
+        <item asset="key" x="300" y="150"/>
+        
+        <item asset="coffee" x="1094" y="262"/>
+        
+    </items>
+
+
+    <characters>
+
+        <player asset="player" x="1170" y="476" direction="left"/>
+
+        <guard asset="guard" x="600" y="128"  toX="600" toY="400"/>
+
+        <guard asset="guard" x="860" y="560"  toX="120" toY="560"/>
+
+        <guard asset="guard" x="120" y="210"  toX="330" toY="210"/>
+
+    </characters>
+
+
+</floor>

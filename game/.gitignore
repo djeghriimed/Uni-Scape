@@ -1,0 +1,7 @@
+.vscode/
+bin/
+obj/
+executable/
+.idea/
+*.DotSettings.user
+*.sln.iml
